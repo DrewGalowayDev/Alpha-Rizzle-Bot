@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>ADIA</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon1.png" rel="icon">
+
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <img src="assets/img/ADIA_logo.png" alt="">
+        <h1 class="sitename">ADIA</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#featured-services">Organs</a></li>
+          <li><a href="#team">Team</a></li>
+          <li class="dropdown"><a href="#features"><span>Chambers</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#"></a></li>
+              <li class="dropdown"><a href="#"><span>Skills Development</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Sub Chamber 1</a></li>
+                  <li><a href="#">Sub Chamber 2</a></li>
+                  <li><a href="#">Sub Chamber 3</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Device Access</a></li>
+              <li><a href="#">Technical Support</a></li>
+              <li><a href="#">Marginalized Groups</a></li>
+              <li><a href="#">Broadband & Policy</a></li>
+            </ul>
+          </li>
+          <li><a href="#pricing">Events</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="#" id="open-auth-modal">Get Started</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center" data-aos="fade-in">
+            <p class="lead message"><em>Join us in building a digitally inclusive, Sustainable and sovereign Africa!</em></p>
+            <h1>Africa Digital Inclusion Aliance</h1>
+            <p>Promoting and Advancing Digital Equity for All</p>
+            <div class="d-flex">
+              <a href="#about" class="btn-get-started">Get to Know Us</a>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="100">
+            <img src="assets/img/Hero_image.jpg" class="img-fluid animated" alt="Africans at remote setting learning digital skills">
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section light-background">
+
+      <div class="container">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><img src="assets/img/clients/globalresearchnetwork_logo.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/innotech_logo.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/ZAFOD.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/Coat_of_arms_of_Kenya.svg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/globalresearchnetwork_logo.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/innotech_logo.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/ZAFOD.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/Coat_of_arms_of_Kenya.svg" class="img-fluid" alt=""></div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+        <div id="about-dynamic"></div>
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Featured Services Section -->
+    <section id="featured-services" class="featured-services section">
+     
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Key Organs</h2>
+        <p>Africa Digital Inclusion Alliance is consist of seven (7) organs</p>
+      </div><!-- End Section Title -->
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div id="organs-dynamic" class="row gy-5"></div>
+      </div>
+
+    </section><!-- /Featured Services Section -->
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Chambers</h2>
+        <p>Africa Digital Inclusion Alliance has setup six (6) Chambers to achive digital inclusion and soveriegnity in Africa</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div id="chambers-dynamic"></div>
+      </div>
+
+    </section><!-- /Features Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Team</h2>
+        <p>Our Team Consist of 5 Board of Directors, 8 Chief Officers, 5 Regional Directors and 25 National Directors</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div id="team-dynamic" class="row gy-4"></div>
+      </div>
+
+    </section><!-- /Team Section -->
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Major Events</h2>
+        <p>At Africa digital inclusion alliance we hold several events, weekly, monthly, quartly and annually in order to achieve digital equity for all Africans</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div id="events-dynamic" class="row gy-4"></div>
+      </div>
+
+    </section><!-- /Pricing Section -->
+
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+    <div class="container">
+      <h3 class="sitename">ADIA</h3>
+      <p>Africa Digital Inclusion Alliance: Promoting Digital Equity for All !</p>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://x.com/AdiaAfrica"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://web.facebook.com/profile.php?id=100092029655051"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.instagram.com/adia_africa54/"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/africa-digital-inclusion-alliance/"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div class="copyright">
+        <span>Copyright</span> <strong class="px-1 sitename">ADIA</strong> <span>All Rights Reserved: 2025</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader 
+  <div id="preloader"></div>
+-->
+  <!-- Signup/Signin Modal -->
+  <div id="auth-modal" class="auth-modal">
+    <div class="auth-modal-content">
+      <span class="auth-close" id="close-auth-modal">&times;</span>
+      <div class="auth-brand text-center">
+        <img src="assets/img/ADIA_logo.png" alt="ADIA Logo" class="auth-logo">
+        <div class="auth-brand-name">ADIA</div>
+      </div>
+      <h2 id="auth-title" class="text-center">Sign Up</h2>
+      <form id="auth-form">
+        <div id="auth-name-group">
+          <label for="auth-name">Name</label>
+          <input type="text" id="auth-name" name="name" />
+        </div>
+        <div>
+          <label for="auth-email">Email</label>
+          <input type="email" id="auth-email" name="email" required />
+        </div>
+        <div>
+          <label for="auth-password">Password</label>
+          <input type="password" id="auth-password" name="password" required />
+        </div>
+        <div id="auth-error" style="color:red;margin:8px 0;"></div>
+        <button type="submit" id="auth-submit">Sign Up</button>
+        <p style="margin-top:10px;font-size:0.95em;" class="text-center">
+          <span id="auth-toggle-msg">Already have an account?</span>
+          <a href="#" id="toggle-auth-mode">Sign In</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <style>
+    .auth-modal {
+      display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100vw; height: 100vh;
+      background: rgba(0,0,0,0.5); justify-content: center; align-items: center;
+    }
+    .auth-modal-content {
+      background: #fff; padding: 2.2rem 2.5rem 2.2rem 2.5rem; border-radius: 14px; max-width: 370px; width: 92%; position: relative;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+      border: 1.5px solid #e3e3e3;
+      animation: auth-pop 0.25s cubic-bezier(.4,2,.6,1) 1;
+    }
+    @keyframes auth-pop {
+      0% { transform: scale(0.85); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .auth-close {
+      position: absolute; right: 1rem; top: 1rem; font-size: 1.7rem; cursor: pointer; color: #888;
+      transition: color 0.2s;
+    }
+    .auth-close:hover { color: #007bff; }
+    .auth-brand {
+      display: flex; flex-direction: column; align-items: center; margin-bottom: 0.7rem;
+    }
+    .auth-logo {
+      width: 54px; height: 54px; object-fit: contain; margin-bottom: 0.2rem; border-radius: 50%; box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      background: #f7f7f7;
+    }
+    .auth-brand-name {
+      font-family: 'Poppins', 'Roboto', Arial, sans-serif; font-size: 1.35rem; font-weight: 700; color: #007bff; letter-spacing: 1px; margin-bottom: 0.2rem;
+    }
+    #auth-title {
+      font-size: 1.35rem; font-weight: 600; margin-bottom: 0.7rem; color: #222;
+    }
+    #auth-form label { display: block; margin-top: 1rem; margin-bottom: 0.25rem; font-weight: 500; color: #444; }
+    #auth-form input {
+      width: 100%; padding: 0.5rem 0.9rem; border: 1.2px solid #cfd8dc; border-radius: 5px; font-size: 1.05rem;
+      background: #f8fafc; margin-bottom: 0.1rem; transition: border 0.2s;
+    }
+    #auth-form input:focus {
+      border: 1.2px solid #007bff; outline: none; background: #fff;
+    }
+    #auth-form button {
+      margin-top: 1.5rem; width: 100%; padding: 0.7rem; background: linear-gradient(90deg,#007bff 60%,#0056b3 100%);
+      color: #fff; border: none; border-radius: 5px; font-size: 1.13rem; font-weight: 600; cursor: pointer; box-shadow: 0 2px 8px rgba(0,123,255,0.08);
+      transition: background 0.2s;
+    }
+    #auth-form button:hover { background: linear-gradient(90deg,#0056b3 60%,#007bff 100%); }
+    #auth-toggle-msg { margin-right: 0.3em; color: #555; }
+    #auth-error { color: #e53935; font-size: 0.98em; margin: 8px 0; text-align: center; }
+    @media (max-width: 500px) { .auth-modal-content { padding: 1rem; } }
+    .text-center { text-align: center; }
+  </style>
+
+  <script>
+    // Modal logic
+    const authModal = document.getElementById('auth-modal');
+    const openAuthBtn = document.getElementById('open-auth-modal');
+    const closeAuthBtn = document.getElementById('close-auth-modal');
+    const toggleAuthMode = document.getElementById('toggle-auth-mode');
+    const authTitle = document.getElementById('auth-title');
+    const authNameGroup = document.getElementById('auth-name-group');
+    const authForm = document.getElementById('auth-form');
+    const authError = document.getElementById('auth-error');
+    const authToggleMsg = document.getElementById('auth-toggle-msg');
+    let isSignup = true;
+
+    openAuthBtn.onclick = function(e) {
+      e.preventDefault();
+      authModal.style.display = 'flex';
+      setAuthMode(true);
+    };
+    closeAuthBtn.onclick = function() { authModal.style.display = 'none'; };
+    window.onclick = function(event) { if (event.target === authModal) authModal.style.display = 'none'; };
+    toggleAuthMode.onclick = function(e) {
+      e.preventDefault();
+      setAuthMode(!isSignup);
+    };
+    function setAuthMode(signup) {
+      isSignup = signup;
+      authTitle.textContent = signup ? 'Sign Up' : 'Sign In';
+      authNameGroup.style.display = signup ? 'block' : 'none';
+      document.getElementById('auth-submit').textContent = signup ? 'Sign Up' : 'Sign In';
+      authToggleMsg.textContent = signup ? 'Already have an account?' : "Don't have an account?";
+      toggleAuthMode.textContent = signup ? 'Sign In' : 'Sign Up';
+      authError.textContent = '';
+      authForm.reset();
+    }
+    authForm.onsubmit = function(e) {
+      e.preventDefault();
+      const name = document.getElementById('auth-name').value.trim();
+      const email = document.getElementById('auth-email').value.trim();
+      const password = document.getElementById('auth-password').value;
+      if (isSignup && !name) { authError.textContent = 'Name is required.'; return; }
+      if (!email || !password) { authError.textContent = 'Email and password are required.'; return; }
+      authError.textContent = '';
+      alert((isSignup ? 'Signed up' : 'Signed in') + ' successfully! (Demo only)');
+      authModal.style.display = 'none';
+    };
+  </script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+
+
+  <!-- Dynamic Sections Script -->
+  <script>
+    // About Section
+    const aboutData = {
+      img: 'assets/img/Conference.png',
+      video: 'https://www.youtube.com/watch?v=n0iC0lcAubA',
+      title: 'About Us',
+      description: 'We are pan African driven ecosystem based and multi-sectoral driven organization that seeks to bridge the digital divide in Africa through an inclusive framework that entails addressing digital skills, internet access, device access, technical support provision, policy research - advocacy and marginalized groups inclusion towards a digitally equitable growth at community and continental levels. To achieve this, we adopt a partnership centric framework as follows;',
+      partners: [
+        {
+          icon: 'bi-mortarboard',
+          title: 'Learning Institution as Implementing Partners',
+          desc: 'Tertiary institutions (Universities, Colleges and vocational institutions), Middle level schools (Secondary schools or High schools) and Primary schools where we provide digital skills training to learners or educators, digital inclusion leadership capacity building, computer/STEM laboratory building through partnerships, research collaborations and technical support provision.'
+        },
+        {
+          icon: 'bi-buildings',
+          title: 'Corporate partners as acceleration partners',
+          desc: 'We engage through digital equity capacity buildings (Business and Workforce Development and Resilience Program), Collaborative projects and Digitally inclusive services from ADIA and their communities.'
+        },
+        {
+          icon: 'bi-globe-europe-africa',
+          title: 'Local and National Governments as Support Partners',
+          desc: 'We engage governments through collaborative policy formulations across all pillars of Digital Inclusion, small scale and large scale projects creation and developments, local, national and continental Digital Inclusion events partnership such as Africa Digital Inclusion Conference and Local Digital Equity Coalition Conventions. Digital Equity Action plans creations.'
+        }
+      ]
+    };
+    const aboutContainer = document.getElementById('about-dynamic');
+    if (aboutContainer) {
+      aboutContainer.innerHTML = `
+        <div class="row gy-4">
+          <div class="col-lg-6 position-relative order-lg-last" data-aos="fade-up" data-aos-delay="200">
+            <img src="${aboutData.img}" class="img-fluid" alt="">
+            <a href="${aboutData.video}" class="glightbox pulsating-play-btn"></a>
+          </div>
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+            <h3>${aboutData.title}</h3>
+            <p>${aboutData.description}</p>
+            <ul>
+              ${aboutData.partners.map(partner => `
+                <li>
+                  <i class="bi ${partner.icon}"></i>
+                  <div>
+                    <h5>${partner.title}</h5>
+                    <p>${partner.desc}</p>
+                  </div>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+        </div>
+      `;
+    }
+    const organsData = [
+      {
+        img: 'assets/img/Assembly.png',
+        icon: 'bi-diagram-3',
+        title: 'General Assembly (ADIGA)',
+        desc: 'An annual gathering at the beginning of the year where all ADIA leaderships that is from Executive council, all committees, governmental bodies, corporate partners and implementation partners administrators represent their positions in regards the state of Digital Inclusion, needs, challenges and preparations. It is hosted by the Chairperson to the General Assembly and the  CEO of the Executive council of ADIA and act as official platform for examining collaborations across various domains of operations by ADIA and all the stakeholders involved.'
+      },
+      {
+        img: 'assets/img/ADIA_Counsil.png',
+        icon: 'bi-broadcast',
+        title: 'Executive Council',
+        desc: 'Represents the leadership of Africa Digital Inclusion Alliance from community level to Sub-National levels, National Levels, Regional Economic Communities levels and at the continental level. The Executive council administrate over all the administrative functions of all the chambers and it creates, develops and manages all the corporate functions of the entire ADIA.'
+      },
+      {
+        img: 'assets/img/operation.png',
+        icon: 'bi-easel',
+        title: 'ADIA Operational Chambers',
+        desc: 'Our mandate for promoting Digital equity for all means high level of impact, corporate operations and quality provisions made to all. Our centers of excellence act as instruments of drivers to creating a local digital industry, contribution to seemless operations within our corporate environment and connecting all our community networks to operate without misaligned efforts and duties. The Africa Digital Inclusion Alliance has 4 Centers of Excellence.'
+      },
+      {
+        img: 'assets/img/specialized_committee.jpg',
+        icon: 'bi-bounding-box-circles',
+        title: 'Specialized Committees',
+        desc: 'This focuses on the sectoral aspect of the digital inclusion work. The committee is made of the Executive council representatives from Chambers, Governmental bodies, academia, NGO, Advocacy based groups and international based organizations operating in Africa. Africa Digital Inclusion Alliance has 5 Specialized Committees.'
+      },
+      {
+        img: 'assets/img/Regional-committees.jpg',
+        icon: 'bi-calendar4-week',
+        title: 'Regional Committees',
+        desc: 'Represents the leadership of Africa Digital Inclusion Alliance from community level to Sub-National levels, National Levels, Regional Economic Communities levels and at the continental level. The Executive council administrate over all the administrative functions of all the chambers and it creates, develops and manages all the corporate functions of the entire ADIA.'
+      },
+      {
+        img: 'assets/img/national_committee.jpg',
+        icon: 'bi-chat-square-text',
+        title: 'National Operational Committees',
+        desc: 'These committees link Africa Digital Inclusion Alliance operational Chambers to the bodies responsible for the development, regulations and creation of ICT industry in various African countries. These operational committees connect ADIA to Ministries of ICT, Local governmental authorities and relevant bodies that influence the digital inclusion landscape of nations.'
+      },
+      {
+        img: 'assets/img/diaspora.png',
+        icon: 'bi-chat-square-text',
+        title: 'AFRICA DIGITAL INCLUSION DIASPORA NETWORK',
+        desc: `Driven by Africa Digital Inclusion Alliance as a major organ, the Africa Digital Inclusion Diaspora Network (ADIDN) is a composite of Africans outside the continent and those interested in contributing to Africa's digital development. This network brings together 5 continents—Europe, Asia, North America, South America, and Australia—headed by our continental directors. Specific nationalities also create national representatives who spearhead the mission of contributing to Africa's development.<br>The Diaspora Network operates under strong pillars: Clear coordination, Policy Interventions, Agile Driven Conversations, Knowledge Exchange, Transnational Research, and Diaspora Philanthropy.<br>The 5 Diaspora Networks operate through a quarterly calendar of activities and an annual Diaspora Engagement Forum for Digital Inclusion in Africa.`
+      }
+    ];
+    const organsContainer = document.getElementById('organs-dynamic');
+    if (organsContainer) {
+      organsData.forEach((organ, idx) => {
+        const col = document.createElement('div');
+        col.className = idx === 6 ? 'col-xl-12 col-md-6' : 'col-xl-4 col-md-6';
+        col.setAttribute('data-aos', 'zoom-in');
+        col.setAttribute('data-aos-delay', String(200 + idx * 100));
+        col.innerHTML = `
+          <div class="service-item">
+            <div class="img">
+              <img src="${organ.img}" class="img-fluid" alt="${organ.title}">
+            </div>
+            <div class="details position-relative">
+              <div class="icon">
+                <i class="bi ${organ.icon}"></i>
+              </div>
+              <a href="service-details.html" class="stretched-link">
+                <h3>${organ.title}</h3>
+              </a>
+              <p>${organ.desc}</p>
+            </div>
+          </div>
+        `;
+        organsContainer.appendChild(col);
+      });
+    }
+
+    // Chambers Section
+    const chambersData = [
+      {
+        img: 'assets/img/skill_development.jpg',
+        title: 'Chambers of Skills Development',
+        desc: [
+          'Aims to drive and instill a life-long learning through digital skilling for learners, re-skilling and upskilling for professionals and general society.',
+          'Through chambers’ undersigned programs, initiatives and events that is all geared towards increasing positive learning outcome, professional productivity outcome, business wholesome growth and building capacity for digital inclusion and equity work in Africa.'
+        ]
+      },
+      {
+        img: 'assets/img/device_access.jpg',
+        title: 'Chamber of Device Access',
+        desc: [
+          'Operationally driven to increase personal and community level ownership of computers such as laptops and desktop computers.',
+          'We achieve all these through a partnership framework anchored on a divided responsibility and financial distribution that ensures resiliency and sustainability in ownership of these devices.'
+        ]
+      },
+      {
+        img: 'assets/img/support.jpg',
+        title: 'Chamber of Technical Support Provission',
+        desc: [
+          'This chamber operates to ensure efficient utilization of digital skills and digital devices in a way that is consistent with area of focus.',
+          'Through technical resource management, e-waste re-purposing and technical skills democratization that creates an ethically driven professionals and awareness on market standards to the society.'
+        ]
+      },
+      {
+        img: 'assets/img/marginalized.jpg',
+        title: 'Chamber of Marginalized Groups Inclusion',
+        desc: [
+          'This chamber aims to use digital inclusion as an agent of socio-economic inclusion to the marginalized communities including the Persons with disabilities, refugees and prisoners through capacity building, awareness, advocacy and device access support towards fulfilling their human rights and privileges.'
+        ]
+      },
+      {
+        img: 'assets/img/broadband.jpg',
+        title: 'Chamber of Broadband and Policy',
+        desc: [
+          'This chamber aims to towards integration of policy and regulation frameworks across Africa through capacity building, multi-stakeholder engagements, advocacy and research on digital inclusion practices annexed on digital rights, sovereignty and data protections.'
+        ]
+      }
+    ];
+    const chambersContainer = document.getElementById('chambers-dynamic');
+    if (chambersContainer) {
+      chambersData.forEach((chamber, idx) => {
+        const row = document.createElement('div');
+        row.className = 'row gy-4 align-items-center features-item';
+        let imgCol = `<div class="col-md-5${idx % 2 === 1 ? ' order-1 order-md-2' : ''} d-flex align-items-center" data-aos="zoom-out" data-aos-delay="${100 + idx * 100}">
+            <img src="${chamber.img}" class="img-fluid" alt="">
+          </div>`;
+        let textCol = `<div class="col-md-7${idx % 2 === 1 ? ' order-2 order-md-1' : ''}" data-aos="fade-up" data-aos-delay="${100 + idx * 100}">
+            <h3>${chamber.title}</h3>
+            ${chamber.desc.map(d => `<p class="fst-italic">${d}</p>`).join('')}
+          </div>`;
+        row.innerHTML = idx % 2 === 1 ? imgCol + textCol : imgCol + textCol;
+        chambersContainer.appendChild(row);
+      });
+    }
+
+    // Team Section
+    const teamData = [
+      {
+        img: 'assets/img/team/Victor.jpeg',
+        name: 'Victor Otieno',
+        role: 'Chief Executive Officer',
+        country: 'Kenya'
+      },
+      {
+        img: 'assets/img/team/Anisa.jpeg',
+        name: 'Anisa Abeytia',
+        role: 'Board Member',
+        country: 'United States'
+      },
+      {
+        img: 'assets/img/team/Patrick.jpeg',
+        name: 'Patrick Okot',
+        role: 'Board Member',
+        country: 'Uganda'
+      },
+      {
+        img: 'assets/img/team/Albashir_Ishaq_Ibrahim.png',
+        name: 'Albashir Ishaq Ibrahim',
+        role: 'Board Member',
+        country: 'Nigeria'
+      }
+    ];
+    const teamContainer = document.getElementById('team-dynamic');
+    if (teamContainer) {
+      teamData.forEach((member, idx) => {
+        const col = document.createElement('div');
+        col.className = 'col-lg-3 col-md-6 d-flex align-items-stretch';
+        col.setAttribute('data-aos', 'fade-up');
+        col.setAttribute('data-aos-delay', String(100 + idx * 100));
+        col.innerHTML = `
+          <div class="team-member">
+            <div class="member-img">
+              <img src="${member.img}" class="img-fluid" alt="">
+            </div>
+            <div class="member-info">
+              <h4>${member.name}</h4>
+              <span>${member.role}</span>
+              <span>${member.country}</span>
+            </div>
+          </div>
+        `;
+        teamContainer.appendChild(col);
+      });
+    }
+
+    // Events Section
+    const eventsData = [
+      {
+        img: 'assets/img/ADIA-event0.jpg',
+        title: 'Africa Digital sovereignty Day',
+        date: 'February Every Year',
+        desc: 'Let’s unite to champion Africa’s digital sovereignty by fostering local innovation, securing our data sovereignty, and collaborating across borders to shape a self-determined, inclusive digital future',
+        link: '#'
+      },
+      {
+        img: 'assets/img/di_conference.png',
+        title: 'Africa Digital Inclusion Conference',
+        date: 'December Every Year',
+        desc: 'The Africa Digital Inclusion Alliance (ADIA) Conference, held annually in December, it unites experts and stakeholders under the theme \'Towards Institutionalization of Digital Inclusion in Africa\' through panels, workshops, and launches. mark your calendars for Africa’s premier digital inclusion event!',
+        link: '#'
+      },
+      {
+        img: 'assets/img/di-leadership.jpg',
+        title: 'Africa Digital Inclusion Leadership Training',
+        date: 'Once Every Month',
+        desc: 'Are you a University, College or TVET student? The Africa Digital Inclusion Alliance Presents to ALL tertiary students across AFRICA and Disciplines an engagement event and training program: DIGITAL INCLUSION LEADERSHIP TRAINING.',
+        link: '#'
+      }
+    ];
+    const eventsContainer = document.getElementById('events-dynamic');
+    if (eventsContainer) {
+      eventsData.forEach((event, idx) => {
+        const col = document.createElement('div');
+        col.className = 'col-lg-4';
+        col.setAttribute('data-aos', 'zoom-in');
+        col.setAttribute('data-aos-delay', '100');
+        col.innerHTML = `
+          <div class="pricing-item">
+            <div class="member-img">
+              <img src="${event.img}" class="img-fluid" alt="">
+            </div>
+            <h4>${event.title}<span> ${event.date}</span></h4>
+            <p>${event.desc}</p>
+            <a href="${event.link}" class="buy-btn">Learn More</a>
+          </div>
+        `;
+        eventsContainer.appendChild(col);
+      });
+    }
+  </script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
